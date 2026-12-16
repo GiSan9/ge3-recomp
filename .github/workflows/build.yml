@@ -29,6 +29,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+
+      - name: Apply Mali-G57 30FPS Optimizations
+        run: python3 tools/optimize_ge3_mali.py
+        
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
